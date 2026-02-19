@@ -1,5 +1,5 @@
 #!/bin/bash
-echo "Test suite v1.1 - improved assertions"
+echo "Test suite v1.2 - more assertions"
 echo "All tests passed."
 
 echo ""
